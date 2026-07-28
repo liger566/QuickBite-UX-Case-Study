@@ -1,2 +1,79 @@
-# QuickBite-UX-Case-Study
-Food Delivery UX Case Study created in Figma.
+# 🍔 QuickBite – Food Delivery UX Case Study
+
+## Overview
+
+QuickBite is a UX case study focused on creating a reliable and stress-free food delivery experience.
+
+---
+
+## Problem Statement
+
+Users often experience:
+
+- Wrong food items
+- Inaccurate delivery ETAs
+- Poor dietary information
+- Slow customer support
+
+---
+
+## UX Process
+
+- UX Research
+- User Persona
+- User Journey Map
+- User Flow
+- Low-Fidelity Wireframes
+
+---
+
+## User Persona
+
+![Persona](assets/persona.png)
+
+---
+
+## User Journey
+
+![Journey](assets/user-journey.png)
+
+---
+
+## User Flow
+
+![Flow](assets/user-flow.png)
+
+---
+
+## Wireframes
+
+![Wireframe1](assets/wireframe1.png)
+
+![Wireframe2](assets/wireframe2.png)
+
+![Wireframe3](assets/wireframe3.png)
+
+![Wireframe4](assets/wireframe4.png)
+
+![Wireframe5](assets/wireframe5.png)
+
+![Wireframe6](assets/wireframe6.png)
+
+---
+
+## Tools
+
+- Figma
+- FigJam
+
+---
+
+## Design Focus
+
+- Order Accuracy
+- Dietary Safety
+- Live Tracking
+- Fast Issue Resolution
+
+##Figma File
+- https://www.figma.com/design/hQfMZTd5S4LmMwaGVCAq8Z/Food-delivery-Wireframe?node-id=17-6&t=Pv5Yh1UvKYffpFp4-1
