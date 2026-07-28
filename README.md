@@ -29,7 +29,17 @@ Users often experience:
 
 ## User Persona
 
-![Persona](assets/persona.png)
+### Persona(profile)
+![Persona](Profile.png)
+
+### Persona(goal & motivations)
+![Persona](User-Persona1.png)
+
+### Persona(pain point & frustrations)
+![Persona](User-Persona2.png)
+
+### Persona(Needs & personality)
+![Persona](User-Persona3.png)
 
 ---
 
@@ -41,7 +51,7 @@ Users often experience:
 
 ## User Flow
 
-![Flow](assets/user-flow.png)
+![Flow](assets/User-Flow.png)
 
 ---
 
